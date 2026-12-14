@@ -71,12 +71,3 @@ Project: Paragon is an in-development ARG-based multi-genre game.
   <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api?username=soulcalibar&show_icons=true&theme=tokyonight&title_color=b60105&icon_color=b60105&hide_border=true&bg_color=00000000&count_private=true" alt="stats" />
   <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=soulcalibar&layout=compact&theme=tokyonight&title_color=b60105&icon_color=b60105&hide_border=true&bg_color=00000000&langs_count=8" alt="top langs" />
 </p>
-
-### 📈 Contribution Graph
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph-gold-gamma.vercel.app/graph?username=soulcalibar&bg_color=00000000&color=b60105&line=b60105&point=c9d1d9&area=true&hide_border=true" alt="activity graph" />
-</p>
-
----
-<p align="center"><i>⭐️ From <a href="https://github.com/soulcalibar">soulcalibar</a></i></p>
